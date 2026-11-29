@@ -115,7 +115,26 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "for name, agent in AGENTS.items():",
+      "caption": "AGENTS and lifespan are never defined, no Agent is shown; _common.py has no imports (FINDINGS.md #1)"
+     },
+     {
+      "text": "Expose the selected backend through Copilot Runtime",
+      "caption": "The runtime step is only this (collapsed) callout; the linked guide shows a Next.js route, no Angular server"
+     }
+    ],
+    "note": [
+     "page says connect the openai agents backend then run backend runtime and angular app and chat works",
+     "following just the page theres nothing to run, chat only answers on a backend and runtime i put together myself",
+     "_common.py has no imports,SLUG and get_forwarded_headers undefined, agent_server.py loops over AGENTS and uses lifespan which are never defined",
+     "no Agent is ever shown,and the linked runtime page only has a next.js route so no server for angular"
+    ]
+   }
   },
   {
    "id": "prebuilt-components",
@@ -291,7 +310,23 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 45067665138 + local probe 2/2 fail (2026-11-23)"
+   "probe": "CI run 45067665138 + local probe 2/2 fail (2026-11-23)",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "await this.copilotKit.core.runAgent({ agent });",
+      "caption": "Fails ng serve: TS2739 AbstractAgent (@copilotkit/angular pins @ag-ui/client 1.0.2, @copilotkit/core uses 1.0.5)"
+     }
+    ],
+    "note": [
+     "page says build ur own chat with injectAgentStore and run it thru copilotKit.core.runAgent",
+     "with the code exactly as given ng serve never compiles,so the app doesnt even open",
+     "error ts2739 type abstractagent is missing _threadId,maxEnforcedEntries on the runAgent line",
+     "copilotkit angular pins ag-ui client 1.0.2 but copilotkit core it pulls in now uses 1.0.5,two different agent types",
+     "thats what u get today from the install line on the quickstart,page doesnt say any version"
+    ]
+   }
   },
   {
    "id": "threads-drawer",
@@ -439,7 +474,26 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "fetch(`/api/weather?city=${encodeURIComponent(city)}`",
+      "caption": "The handler fetches /api/weather; the page never shows or links that endpoint"
+     },
+     {
+      "text": "then the city and the tool result",
+      "caption": "Promised result; the card shows the app index.html instead of weather"
+     }
+    ],
+    "note": [
+     "page says ask for weather in paris and the card shows loading then the city and the tool result",
+     "card does render but the result line is a whole html page,the angular index.html",
+     "handler fetches /api/weather?city= but the page never gives that endpoint or says where it comes from",
+     "so the tool never returns weather, u have to write your own weather api to make it work"
+    ]
+   }
   },
   {
    "id": "a2ui",
@@ -471,7 +525,26 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "catalog: productCatalog,",
+      "caption": "productCatalog is never defined anywhere on the page"
+     },
+     {
+      "text": "A catalog is required: without one, A2UI stays off even when the runtime",
+      "caption": "So following the page, A2UI stays off"
+     }
+    ],
+    "note": [
+     "page says pass your catalog thru provideCopilotKit a2ui and the chat renders your catalog components",
+     "asked for a flight card and only got a plain text reply,no a2ui surface at all",
+     "the config uses productCatalog which is never defined,catalog snippets also use dynamicString AcmeBadge PanelComponent with no imports",
+     "page itself says without a catalog a2ui stays off,so as written theres nothing to render with"
+    ]
+   }
   },
   {
    "id": "mcp-apps",
@@ -503,7 +576,22 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "caption": "No MCP server, no runtime mcpApps config, no agent change shown"
+     }
+    ],
+    "note": [
+     "page says add provideMCPApps and the chat renders the app resources an mcp server returns",
+     "added it exactly,asked for an app and the agent just says no mcp app tool is available",
+     "page never says which mcp server to use or where to connect it,runtime config isnt shown either",
+     "only the browser provider is on the page so nothing can ever return an app"
+    ]
+   }
   },
   {
    "id": "open-generative-ui",
@@ -535,7 +623,22 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Generated code runs in a sandboxed iframe without same-origin access.",
+      "caption": "Only the frontend provider is shown; no sandboxed UI ever renders"
+     }
+    ],
+    "note": [
+     "page says add openGenerativeUI with sandboxFunctions and the agent streams sandboxed html into the chat",
+     "asked for 3 filter buttons,no sandbox iframe ever shows,agent just writes html buttons into the message and they dont do anything",
+     "asked straight out and the agent says it has no generatesandboxedui tool",
+     "page only shows the angular provider,nothing about turning open generative ui on in the runtime"
+    ]
+   }
   },
   {
    "id": "shared-state",
@@ -567,7 +670,22 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI runs 44708218250 + 44711977267 (2/2 fail)"
+   "probe": "CI runs 44708218250 + 44711977267 (2/2 fail)",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "then ask the agent for the current priority",
+      "caption": "Page promises the agent answers \"high\" after agent.setState; the OpenAI Agents agent never sees the state"
+     }
+    ],
+    "note": [
+     "page says click mark high priority then ask the agent and it answers high",
+     "panel shows priority high but the agent cant tell which priority it is",
+     "agent.setState never reaches the agent,nothing on the backend reads the state",
+     "page shows only the angular side,no backend step at all"
+    ]
+   }
   },
   {
    "id": "agent-readonly",
@@ -655,7 +773,26 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "When the backend agent pauses for input",
+      "caption": "No page shows an OpenAI Agents backend that pauses / emits an interrupt"
+     },
+     {
+      "text": "injectInterrupt<ReviewRequest>(\"default\")",
+      "caption": "The default (quickstart) agent never interrupts; payload shape (title, choices) never shown"
+     }
+    ],
+    "note": [
+     "page says when the backend agent pauses injectInterrupt gives u the pending decision",
+     "asked to ship the release,the agent just answers,no review panel ever shows",
+     "injectInterrupt default watches the quickstart agent which never pauses",
+     "page never shows an openai agents backend that interrupts or what payload gives title and choices"
+    ]
+   }
   },
   {
    "id": "headless-interrupts",
@@ -687,7 +824,25 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "When the backend agent emits an AG-UI interrupt",
+      "caption": "No backend that emits an interrupt is shown"
+     },
+     {
+      "text": "injectAgentStore(\"ticketing\")",
+      "caption": "No \"ticketing\" agent is registered anywhere on the page"
+     }
+    ],
+    "note": [
+     "page says store interruptController holds the pending decision when the backend interrupts",
+     "asked to ship the ticket,the agent just replies,no approval ever shows",
+     "injectAgentStore ticketing but no ticketing agent exists anywhere and no backend that interrupts"
+    ]
+   }
   },
   {
    "id": "webmcp",
@@ -747,7 +902,26 @@
     "approvedAt": null,
     "by": null
    },
-   "probe": "CI run 44708218250"
+   "probe": "CI run 44708218250",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "readDelegations(this.agentStore().state())",
+      "caption": "Frontend snippet is a class fragment: readDelegations, subAgentRendererConfig, SubAgentName never defined"
+     },
+     {
+      "text": "The Angular Showcase uses this source:",
+      "caption": "The only full frontend (Code tab) is React/Next.js"
+     }
+    ],
+    "note": [
+     "page says the ui renders a live delegation log while the supervisor delegates",
+     "the agent code is there but the angular part is a fragment,readDelegations subAgentRendererConfig SubAgentName never defined",
+     "code tab only has react next.js files,no angular log",
+     "had to write the delegation log myself and add demo_agents _common,then the sub agents show up"
+    ]
+   }
   },
   {
    "id": "auth",

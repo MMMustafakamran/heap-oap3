@@ -5,7 +5,7 @@
  *
  * ❌/⚠️ pages (assignment.json) end with the level-1 tail: back to the doc, drag-select each
  * faulty snippet (FINDING_EVIDENCE), then the note typed into Notepad (humanizeNote, via
- * showFinding). ✅ pages are plain working takes (AUTORECORDER.md sections 2-3).
+ * writeFindingNote). ✅ pages are plain working takes (AUTORECORDER.md sections 2-3).
  */
 import { execFile } from 'node:child_process';
 import { appendFileSync, mkdirSync } from 'node:fs';
@@ -18,121 +18,31 @@ import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { attachImage } from './attach-image';
-import { type DocEvidence, showFinding } from './doc-evidence';
-import { glideClick, glideTo } from './glide-click';
+import { glideClick, glideTo } from '../core/glide-click';
+import { loadFindings } from '../core/findings';
+import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
+import { humanizeNote } from '../core/overlays/note-style';
 
-// ---------------------------------------------------------------------------------------------
-// Findings shown at the end of ❌/⚠️ clips. `text` is matched on the rendered doc page.
-// ---------------------------------------------------------------------------------------------
+const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
 
-export const FINDING_EVIDENCE: Record<string, DocEvidence[]> = {
-  quickstart: [
-    { text: 'for name, agent in AGENTS.items():', caption: 'AGENTS and lifespan are never defined, no Agent is shown; _common.py has no imports (FINDINGS.md #1)' },
-    { text: 'Expose the selected backend through Copilot Runtime', caption: 'The runtime step is only this (collapsed) callout; the linked guide shows a Next.js route, no Angular server' },
-  ],
-  'gen-ui-tool-rendering': [
-    { text: 'fetch(`/api/weather?city=${encodeURIComponent(city)}`', caption: 'The handler fetches /api/weather; the page never shows or links that endpoint' },
-    { text: 'then the city and the tool result', caption: 'Promised result; the card shows the app index.html instead of weather' },
-  ],
-  a2ui: [
-    { text: 'catalog: productCatalog,', caption: 'productCatalog is never defined anywhere on the page' },
-    { text: 'A catalog is required: without one, A2UI stays off even when the runtime', caption: 'So following the page, A2UI stays off' },
-  ],
-  'open-generative-ui': [
-    { text: 'Generated code runs in a sandboxed iframe without same-origin access.', caption: 'Only the frontend provider is shown; no sandboxed UI ever renders' },
-  ],
-  'mcp-apps': [
-    { text: 'MCP resource and tool requests travel through the selected AG-UI agent.', caption: 'No MCP server, no runtime mcpApps config, no agent change shown' },
-  ],
-  // --- shared-state / agent-readonly / hitl / interrupts / sub-agents (2026-11-18) ---
-  'shared-state': [
-    { text: 'then ask the agent for the current priority', caption: 'Page promises the agent answers "high" after agent.setState; the OpenAI Agents agent never sees the state' },
-  ],
-  'use-interrupt': [
-    { text: 'When the backend agent pauses for input', caption: 'No page shows an OpenAI Agents backend that pauses / emits an interrupt' },
-    { text: 'injectInterrupt<ReviewRequest>("default")', caption: 'The default (quickstart) agent never interrupts; payload shape (title, choices) never shown' },
-  ],
-  'headless-interrupts': [
-    { text: 'When the backend agent emits an AG-UI interrupt', caption: 'No backend that emits an interrupt is shown' },
-    { text: 'injectAgentStore("ticketing")', caption: 'No "ticketing" agent is registered anywhere on the page' },
-  ],
-  'clf-headless-ui': [
-    { text: 'await this.copilotKit.core.runAgent({ agent });', caption: 'Fails ng serve: TS2739 AbstractAgent (@copilotkit/angular pins @ag-ui/client 1.0.2, @copilotkit/core uses 1.0.5)' },
-  ],
-  'multi-agent-subagents': [
-    { text: 'readDelegations(this.agentStore().state())', caption: 'Frontend snippet is a class fragment: readDelegations, subAgentRendererConfig, SubAgentName never defined' },
-    { text: 'The Angular Showcase uses this source:', caption: 'The only full frontend (Code tab) is React/Next.js' },
-  ],
-};
+// Findings shown at the end of ❌/⚠️ clips: on each page's `finding` record in assignment.json
+// (evidence `text` is matched on the rendered doc page; note = the Notepad lines).
+export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
 // Doc step highlights these before the IDE (no KNOWN_ISSUE set in this repo, so no skip list).
 registerDocEvidence(FINDING_EVIDENCE);
 
-export const FINDING_NOTES: Record<string, string> = {
-  quickstart: [
-    "page says connect the openai agents backend then run backend runtime and angular app and chat works",
-    "following just the page theres nothing to run, chat only answers on a backend and runtime i put together myself",
-    "_common.py has no imports,SLUG and get_forwarded_headers undefined, agent_server.py loops over AGENTS and uses lifespan which are never defined",
-    "no Agent is ever shown,and the linked runtime page only has a next.js route so no server for angular",
-  ].join('\n'),
-  'gen-ui-tool-rendering': [
-    "page says ask for weather in paris and the card shows loading then the city and the tool result",
-    "card does render but the result line is a whole html page,the angular index.html",
-    "handler fetches /api/weather?city= but the page never gives that endpoint or says where it comes from",
-    "so the tool never returns weather, u have to write your own weather api to make it work",
-  ].join('\n'),
-  a2ui: [
-    "page says pass your catalog thru provideCopilotKit a2ui and the chat renders your catalog components",
-    "asked for a flight card and only got a plain text reply,no a2ui surface at all",
-    "the config uses productCatalog which is never defined,catalog snippets also use dynamicString AcmeBadge PanelComponent with no imports",
-    "page itself says without a catalog a2ui stays off,so as written theres nothing to render with",
-  ].join('\n'),
-  'open-generative-ui': [
-    "page says add openGenerativeUI with sandboxFunctions and the agent streams sandboxed html into the chat",
-    "asked for 3 filter buttons,no sandbox iframe ever shows,agent just writes html buttons into the message and they dont do anything",
-    "asked straight out and the agent says it has no generatesandboxedui tool",
-    "page only shows the angular provider,nothing about turning open generative ui on in the runtime",
-  ].join('\n'),
-  'mcp-apps': [
-    "page says add provideMCPApps and the chat renders the app resources an mcp server returns",
-    "added it exactly,asked for an app and the agent just says no mcp app tool is available",
-    "page never says which mcp server to use or where to connect it,runtime config isnt shown either",
-    "only the browser provider is on the page so nothing can ever return an app",
-  ].join('\n'),
-  // --- shared-state / agent-readonly / hitl / interrupts / sub-agents (2026-11-18) ---
-  'shared-state': [
-    'page says click mark high priority then ask the agent and it answers high',
-    'panel shows priority high but the agent cant tell which priority it is',
-    'agent.setState never reaches the agent,nothing on the backend reads the state',
-    'page shows only the angular side,no backend step at all',
-  ].join('\n'),
-  'use-interrupt': [
-    'page says when the backend agent pauses injectInterrupt gives u the pending decision',
-    'asked to ship the release,the agent just answers,no review panel ever shows',
-    'injectInterrupt default watches the quickstart agent which never pauses',
-    'page never shows an openai agents backend that interrupts or what payload gives title and choices',
-  ].join('\n'),
-  'headless-interrupts': [
-    'page says store interruptController holds the pending decision when the backend interrupts',
-    'asked to ship the ticket,the agent just replies,no approval ever shows',
-    'injectAgentStore ticketing but no ticketing agent exists anywhere and no backend that interrupts',
-  ].join('\n'),
-  'clf-headless-ui': [
-    'page says build ur own chat with injectAgentStore and run it thru copilotKit.core.runAgent',
-    'with the code exactly as given ng serve never compiles,so the app doesnt even open',
-    'error ts2739 type abstractagent is missing _threadId,maxEnforcedEntries on the runAgent line',
-    'copilotkit angular pins ag-ui client 1.0.2 but copilotkit core it pulls in now uses 1.0.5,two different agent types',
-    'thats what u get today from the install line on the quickstart,page doesnt say any version',
-  ].join('\n'),
-  'multi-agent-subagents': [
-    'page says the ui renders a live delegation log while the supervisor delegates',
-    'the agent code is there but the angular part is a fragment,readDelegations subAgentRendererConfig SubAgentName never defined',
-    'code tab only has react next.js files,no angular log',
-    'had to write the delegation log myself and add demo_agents _common,then the sub agents show up',
-  ].join('\n'),
-};
+/** Pastes the finding note into Notepad (humanized), with timeline marks. */
+async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
+  if (!note) return;
+  mark('notepad');
+  await openNotepad(page, fileName);
+  await typeInNotepad(page, humanizeNote(note), TYPING);
+  await closeNotepad(page, 4000);
+  mark('notepad-closed');
+}
 
 async function writeFinding(page: Page, id: string, config: Parameters<PageActionHandler>[1]): Promise<void> {
-  await showFinding(page, config, FINDING_EVIDENCE[id], FINDING_NOTES[id]);
+  await writeFindingNote(page, FINDING_NOTES[id], `finding-${config.id}.txt`);
 }
 
 async function settle(page: Page, msgCount: number, ctx: ActionContext, quietMs = 3000): Promise<void> {
