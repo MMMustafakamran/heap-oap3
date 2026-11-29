@@ -2,7 +2,7 @@
 
 <!-- GENERATED from registry.json by 2-shared/qa-kit/registry.py. Do not edit: change the registry entry. -->
 
-Docs QA harness for CopilotKit + OpenAI Agents (Python) (angular): https://docs.copilotkit.ai/angular/openai-agents-python. One route per doc page, doc code verbatim, one clip per page. The goal is to show doc defects; fixes that hide one are banned. Overview: [README.md](README.md).
+Docs QA harness for CopilotKit + OpenAI Agents (Python) (angular): https://docs.copilotkit.ai/angular/openai-agents-python. One route per doc page, doc code verbatim, one clip per page. The goal is to show doc defects; fixes that hide one are banned. Overview: [readme.md](readme.md).
 
 ## Rules
 
