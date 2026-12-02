@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking it to ship a ticket.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.601,
+ "file": "74b40ae661ef47eb32158c922f6c46e4.mp3",
+ "clip": "OAP-angular-20-HeadlessInterrupts",
+ "at": "action"
+}

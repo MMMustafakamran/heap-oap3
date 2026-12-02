@@ -1,34 +1,42 @@
 {
  "clip": "OAP-angular-15-OpenGenerativeUi",
- "page": "open-generative-ui",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Open Generative UI page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "This is the Open Generative UI page, Angular with OpenAI Agents, and umm, it's not working."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, the page only shows the frontend config, the runtime flag that turns it on is never shown."
+   "text": "It says the generated code runs in a sandboxed iframe, but only the frontend provider is shown."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So here's my project, the provider config's from the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. It should render a small dashboard filter in a sandbox, but the agent just writes the buttons as plain HTML in its message."
+   "text": "Ok, let's give it a try."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for a few filter buttons right in the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, this can take a moment."
+  },
+  {
+   "at": "result",
+   "text": "No sandbox ever appears, uh, the buttons come back as plain text."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page only gives the frontend part."
+   "text": "So the page only covers the Angular side, nothing about turning this on in the runtime."
   },
   {
    "at": "+",
-   "text": "Without the runtime open generative UI flag, nothing sandboxed ever renders."
-  },
-  {
-   "at": "+",
-   "text": "So umm, this one needs fixing, please look into it."
+   "text": "Anyway, this one needs a fix."
   }
- ]
+ ],
+ "page": "open-generative-ui"
 }

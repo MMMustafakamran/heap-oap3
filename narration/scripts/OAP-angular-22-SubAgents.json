@@ -1,42 +1,54 @@
 {
  "clip": "OAP-angular-22-SubAgents",
- "page": "multi-agent-subagents",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Sub-agents page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "So this is the Sub-agents page for Angular with OpenAI Agents, and there's an issue with it."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, the Angular code is a fragment, read delegations and the renderer config are never defined."
+   "text": "The Angular code is a piece of a class, umm, read delegations and the renderer config are never defined."
   },
   {
    "at": "evidence#2",
-   "text": "And the full code under the Code tab is React, not Angular."
+   "text": "And the full code under the code tab is React, not Angular."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project with the agent from the page."
   },
   {
-   "at": "+",
-   "text": "This part, the delegation log and the common model settings, wasn't on the page, so I added it myself."
+   "at": "added",
+   "text": "This delegation log, I wrote it myself, since the page doesn't give a working one."
+  },
+  {
+   "at": "added#2",
+   "text": "And the model setting here, uh, the page never says what it is."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. With my own log the sub-agents show up, but with just the page's Angular code, there's no delegation log you can build."
+   "text": "Let's kick it off."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for a short blog post, researched, drafted and critiqued."
+  },
+  {
+   "at": "sent",
+   "text": "This one takes a while."
+  },
+  {
+   "at": "result",
+   "text": "The sub-agents do show up, but only in the log I wrote, the page's Angular code can't give you that."
   },
   {
    "at": "notepad",
-   "text": "So basically, the agent code is fine, but the Angular side is incomplete."
+   "text": "So the agent side is fine, but the Angular delegation log has to be built from scratch."
   },
   {
    "at": "+",
-   "text": "So you have to write the delegation log yourself."
-  },
-  {
-   "at": "+",
-   "text": "Alright, that's the issue, kindly sort it out."
+   "text": "That's what I found, could you take a look?"
   }
- ]
+ ],
+ "page": "multi-agent-subagents"
 }

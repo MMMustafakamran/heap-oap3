@@ -16,6 +16,7 @@ import { type ActionContext, type PageActionHandler } from '../core/types';
 import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
+import { voiceGate } from '../core/voice';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { attachImage } from './attach-image';
 import { glideClick, glideTo } from '../core/glide-click';
@@ -34,6 +35,7 @@ registerDocEvidence(FINDING_EVIDENCE);
 /** Pastes the finding note into Notepad (humanized), with timeline marks. */
 async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
   if (!note) return;
+  await voiceGate('notepad'); // VOICE §4: the result line ends before Notepad opens
   mark('notepad');
   await openNotepad(page, fileName);
   await typeInNotepad(page, humanizeNote(note), TYPING);

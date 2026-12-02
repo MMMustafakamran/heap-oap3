@@ -1,38 +1,46 @@
 {
  "clip": "OAP-angular-19-UseInterrupt",
- "page": "use-interrupt",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Pausing the Agent for Input page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "So this is the Pausing the Agent for Input page, Angular, OpenAI Agents, and I've hit a problem."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, it talks about the backend agent pausing for input, but no backend that pauses is shown."
+   "text": "It talks about the backend agent pausing, umm, but no backend that pauses is ever shown."
   },
   {
    "at": "evidence#2",
-   "text": "And this watches the default agent, which never interrupts."
+   "text": "And this watches the default agent, which never pauses."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my app with the page's interrupt code."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to ship the release, it should show a review panel, but the agent just answers, nothing pauses."
+   "text": "Ok, let's see what happens."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to ship the release."
+  },
+  {
+   "at": "sent",
+   "text": "Waiting to see if it stops for me."
+  },
+  {
+   "at": "result",
+   "text": "No review panel, uh, the agent just answers and carries on."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page needs an agent that interrupts but never gives one."
+   "text": "So the page needs an agent that interrupts and never gives one, or the shape of what it sends."
   },
   {
    "at": "+",
-   "text": "And it doesn't say what the payload should look like either."
-  },
-  {
-   "at": "+",
-   "text": "That's it for this one, kindly look into this issue."
+   "text": "That's all for this one, please look into it."
   }
- ]
+ ],
+ "page": "use-interrupt"
 }

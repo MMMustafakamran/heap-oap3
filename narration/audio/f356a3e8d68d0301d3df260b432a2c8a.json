@@ -1,0 +1,9 @@
+{
+ "text": "Ok, it's answering.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.554,
+ "file": "f356a3e8d68d0301d3df260b432a2c8a.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "sent"
+}

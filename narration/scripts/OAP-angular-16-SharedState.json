@@ -1,34 +1,42 @@
 {
  "clip": "OAP-angular-16-SharedState",
- "page": "shared-state",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Shared State page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "Ok, I'm on the Shared State page for OpenAI Agents and Angular, and something's wrong here."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, it says after marking high priority, the agent answers high."
+   "text": "It says after you mark it high priority, the agent will answer high."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the Angular side is copied from the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. After marking high priority I asked the agent, it should say high, but it can't tell what the priority is."
+   "text": "Let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm setting it to high priority and then asking the agent about it."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's answering."
+  },
+  {
+   "at": "result",
+   "text": "The panel says high, but the agent has no idea."
   },
   {
    "at": "notepad",
-   "text": "So basically, the state is set in the browser, but nothing on the agent side reads it."
+   "text": "The state only lives in the browser, and the page shows nothing on the agent side that reads it."
   },
   {
    "at": "+",
-   "text": "The page only shows the Angular part, there's no backend step at all."
-  },
-  {
-   "at": "+",
-   "text": "So this needs a fix, kindly check it."
+   "text": "Could someone look into this, please?"
   }
- ]
+ ],
+ "page": "shared-state"
 }

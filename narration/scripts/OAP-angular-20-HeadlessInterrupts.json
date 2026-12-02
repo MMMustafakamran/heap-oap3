@@ -1,38 +1,50 @@
 {
  "clip": "OAP-angular-20-HeadlessInterrupts",
- "page": "headless-interrupts",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless Interrupts page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "Alright, this is the Headless Interrupts page for OpenAI Agents on Angular, and it's not working."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, it says the backend agent emits an interrupt, but no such backend is shown."
+   "text": "It says the backend emits an interrupt, but there's no such backend on the page."
   },
   {
    "at": "evidence#2",
-   "text": "And it uses a ticketing agent that's never registered anywhere."
+   "text": "And it reads from a ticketing agent that's never set up, umm, anywhere."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, the store code is from the page."
   },
   {
-   "at": "+",
-   "text": "This part, registering the ticketing agent, wasn't on the page, so I added it myself."
+   "at": "added",
+   "text": "Registering the ticketing agent here, that's mine, the page doesn't have it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to ship the ticket, it should show an approval, but the agent just replies, no approval shows up."
+   "text": "Let's start it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to ship a ticket."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, let's see."
+  },
+  {
+   "at": "result",
+   "text": "It just replies, there's no approval to click."
   },
   {
    "at": "notepad",
-   "text": "So basically, there's no ticketing agent and no backend that interrupts."
+   "text": "There's no ticketing agent and no backend that pauses, so the approval never comes."
   },
   {
    "at": "+",
-   "text": "So yeah, kindly check this and fix it."
+   "text": "So yeah, please sort this one out."
   }
- ]
+ ],
+ "page": "headless-interrupts"
 }

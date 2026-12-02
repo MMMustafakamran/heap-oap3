@@ -1,0 +1,9 @@
+{
+ "text": "The sub-agents do show up, but only in the log I wrote, the page's Angular code can't give you that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.291,
+ "file": "fa9bc62a6c97205577e6af8a5649aaac.mp3",
+ "clip": "OAP-angular-22-SubAgents",
+ "at": "result"
+}

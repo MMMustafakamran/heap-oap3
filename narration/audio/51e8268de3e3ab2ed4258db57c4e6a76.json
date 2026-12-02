@@ -1,0 +1,9 @@
+{
+ "text": "No review panel, uh, the agent just answers and carries on.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.805,
+ "file": "51e8268de3e3ab2ed4258db57c4e6a76.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "result"
+}

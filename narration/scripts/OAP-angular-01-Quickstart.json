@@ -1,62 +1,70 @@
 {
  "clip": "OAP-angular-01-Quickstart",
- "page": "quickstart",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Angular quickstart for OpenAI Agents, and I'm reporting a problem on this page."
+   "text": "Ok, this is the Angular quickstart for OpenAI Agents, and umm, it's got a problem I want to show."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, the agent server loops over AGENTS and uses a lifespan, but neither one is ever defined, and no agent is shown."
+   "text": "The agent server loops over agents and uses a lifespan, and neither of those is ever defined."
   },
   {
    "at": "evidence#2",
-   "text": "And the runtime step is just this callout, the linked guide only has a Next.js route."
+   "text": "And the runtime step is just this callout, the guide it links is for Next.js."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So here's my project, with the code from the page."
   },
   {
    "at": "added",
-   "text": "In the common file, umm, the imports, the constants and the forwarded headers helper weren't on the page, so I added them."
+   "text": "The imports and helpers in this common file weren't given, so I added them."
   },
   {
    "at": "added#2",
-   "text": "In the agent server, the imports weren't given either, so I added them."
+   "text": "Same in the agent server, no imports on the page."
   },
   {
    "at": "added#3",
-   "text": "The lifespan is used but never defined, so I wrote it."
+   "text": "This lifespan, uh, it's used but never written, so I wrote it."
   },
   {
    "at": "added#4",
-   "text": "This part, the agent and the agents registry, wasn't on the page, so I added it myself."
+   "text": "The agent itself and the registry, also mine."
   },
   {
    "at": "added#5",
-   "text": "And the page never says how to start the server, so I added this."
+   "text": "The page never says how to start the server, so this bit's added."
   },
   {
    "at": "added#6",
-   "text": "Uh, and this whole runtime server wasn't on the page, so I added it myself."
+   "text": "And this whole runtime server for Angular, I had to build it myself."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. On my own setup the chat answers, but following only the page, there's nothing you can actually run."
+   "text": "Alright, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "Just checking it's connected."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, waiting on it."
+  },
+  {
+   "at": "result",
+   "text": "So it answers, but only on the setup I pieced together, the page alone doesn't give you anything that runs."
   },
   {
    "at": "notepad",
-   "text": "So basically, the backend code is a fragment, no imports, no agent, no registry."
+   "text": "Basically the backend is a fragment, no imports, no agent, and there's no Angular runtime server at all."
   },
   {
    "at": "+",
-   "text": "And there's no runtime server for Angular, so you have to build it all yourself."
-  },
-  {
-   "at": "+",
-   "text": "So yeah, this is the issue, kindly fix it."
+   "text": "So, umm, please have someone look at this."
   }
- ]
+ ],
+ "page": "quickstart"
 }

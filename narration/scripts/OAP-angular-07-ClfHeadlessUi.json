@@ -1,12 +1,42 @@
 {
  "clip": "OAP-angular-07-ClfHeadlessUi",
- "page": "clf-headless-ui",
  "segments": [
-  {"at": "doc", "text": "Ok so this is the Headless UI page for OpenAI Agents with Angular, and I'm reporting a problem on this page."},
-  {"at": "evidence", "text": "So this is the problem, umm, this run agent line from the page doesn't compile anymore with today's packages."},
-  {"at": "ide", "text": "This is my project, I've implemented the exact code from the doc."},
-  {"at": "demo", "text": "Moving on to the demo. It should show my own chat box, but the app never opens, because ng serve fails to compile."},
-  {"at": "notepad", "text": "So basically, the page says you can drive your own chat with run agent, but the build fails with a type error, uh, the Angular package and the core package now ship two different agent types."},
-  {"at": "+", "text": "Ok so yeah, please have a look at this one and get it fixed."}
- ]
+  {
+   "at": "doc",
+   "text": "So this is the Headless UI page for OpenAI Agents with Angular, and it's broken right now."
+  },
+  {
+   "at": "evidence",
+   "text": "This run agent line, umm, with today's packages it doesn't compile."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my app, the component is exactly what the page gives."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's try to open it."
+  },
+  {
+   "at": "action",
+   "text": "It should be my own chat box here."
+  },
+  {
+   "at": "+",
+   "text": "Taking a while."
+  },
+  {
+   "at": "error",
+   "text": "Yeah, the app never loads, the build fails on a type error."
+  },
+  {
+   "at": "notepad",
+   "text": "So the Angular package and the core package now bring two different agent types, and the page's code won't build."
+  },
+  {
+   "at": "+",
+   "text": "Hope you can get this one sorted."
+  }
+ ],
+ "page": "clf-headless-ui"
 }

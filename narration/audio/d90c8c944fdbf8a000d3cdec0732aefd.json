@@ -1,0 +1,9 @@
+{
+ "text": "The state only lives in the browser, and the page shows nothing on the agent side that reads it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.641,
+ "file": "d90c8c944fdbf8a000d3cdec0732aefd.mp3",
+ "clip": "OAP-angular-16-SharedState",
+ "at": "notepad"
+}

@@ -1,38 +1,46 @@
 {
  "clip": "OAP-angular-13-A2ui",
- "page": "a2ui",
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the A2UI page for OpenAI Agents with Angular, and I'm reporting a problem on this page."
+   "text": "So this one's the A2UI page for OpenAI Agents on Angular, and, uh, it doesn't work as is."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, the catalog here, product catalog, is never defined anywhere."
+   "text": "The config passes a product catalog that's never defined anywhere."
   },
   {
    "at": "evidence#2",
-   "text": "And the page itself says without a catalog, A2UI stays off."
+   "text": "And the page itself says without a catalog, A2UI just stays off."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, with the page's provider setup."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for a flight card, it should render one, but nothing shows up, the agent just answers in text."
+   "text": "Ok, let's see."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for a flight card from the catalog."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, it's thinking it over."
+  },
+  {
+   "at": "result",
+   "text": "No card, just a plain text answer."
   },
   {
    "at": "notepad",
-   "text": "So basically, the catalog the page needs is never shown, and the other snippets have no imports."
+   "text": "So the catalog it needs is never given, the other snippets have no imports either, so nothing can render."
   },
   {
    "at": "+",
-   "text": "So A2UI stays off and nothing renders."
-  },
-  {
-   "at": "+",
-   "text": "So yeah, please take a look and fix this."
+   "text": "Worth fixing, please have a look."
   }
- ]
+ ],
+ "page": "a2ui"
 }

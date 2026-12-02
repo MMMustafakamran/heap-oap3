@@ -1,0 +1,9 @@
+{
+ "text": "Basically the backend is a fragment, no imports, no agent, and there's no Angular runtime server at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.452,
+ "file": "5b15b7c289d3e5206f2a74fffd50e571.mp3",
+ "clip": "OAP-angular-01-Quickstart",
+ "at": "notepad"
+}
