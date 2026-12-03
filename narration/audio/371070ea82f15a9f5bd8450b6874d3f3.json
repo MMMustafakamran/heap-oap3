@@ -1,0 +1,9 @@
+{
+ "text": "It talks about the backend emitting an interrupt, but no such backend is on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.944,
+ "file": "371070ea82f15a9f5bd8450b6874d3f3.mp3",
+ "clip": "OAP-angular-20-HeadlessInterrupts",
+ "at": "evidence"
+}

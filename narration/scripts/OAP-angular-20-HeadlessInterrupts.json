@@ -3,47 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Headless Interrupts page for OpenAI Agents on Angular, and it's not working."
+   "text": "Alright, Headless Interrupts for OpenAI Agents, Angular, and there's an issue here."
   },
   {
    "at": "evidence",
-   "text": "It says the backend emits an interrupt, but there's no such backend on the page."
+   "text": "It talks about the backend emitting an interrupt, but no such backend is on the page."
   },
   {
    "at": "evidence#2",
-   "text": "And it reads from a ticketing agent that's never set up, umm, anywhere."
-  },
-  {
-   "at": "ide",
-   "text": "This is my project, the store code is from the page."
-  },
-  {
-   "at": "added",
-   "text": "Registering the ticketing agent here, that's mine, the page doesn't have it."
-  },
-  {
-   "at": "demo",
-   "text": "Let's start it."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking it to ship a ticket."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's see."
-  },
-  {
-   "at": "result",
-   "text": "It just replies, there's no approval to click."
-  },
-  {
-   "at": "notepad",
-   "text": "There's no ticketing agent and no backend that pauses, so the approval never comes."
+   "text": "And this store asks for a ticketing agent that isn't defined or registered anywhere."
   },
   {
    "at": "+",
-   "text": "So yeah, please sort this one out."
+   "text": "So both the agent and the interrupt are missing, there's nothing here to connect to."
+  },
+  {
+   "at": "notepad",
+   "text": "The store code is fine on its own, it just has no agent behind it."
+  },
+  {
+   "at": "+",
+   "text": "Ok, that's the one."
   }
  ],
  "page": "headless-interrupts"

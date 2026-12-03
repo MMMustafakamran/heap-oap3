@@ -1,0 +1,9 @@
+{
+ "text": "All it gives you is provideMCPApps, and this line says requests go through the agent, but there's no MCP server and no runtime config shown.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.006,
+ "file": "9f4b25c53e8c8ddf3a8e4773a779ebc9.mp3",
+ "clip": "OAP-angular-14-McpApps",
+ "at": "evidence"
+}

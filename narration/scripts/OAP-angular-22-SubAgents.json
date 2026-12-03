@@ -3,51 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Sub-agents page for Angular with OpenAI Agents, and there's an issue with it."
+   "text": "Ok, Sub-Agents for OpenAI Agents on Angular, and the frontend part has a problem."
   },
   {
    "at": "evidence",
-   "text": "The Angular code is a piece of a class, umm, read delegations and the renderer config are never defined."
+   "text": "This Angular snippet is just a piece of a class, readDelegations and the renderer config are never defined."
   },
   {
    "at": "evidence#2",
-   "text": "And the full code under the code tab is React, not Angular."
-  },
-  {
-   "at": "ide",
-   "text": "Here's my project with the agent from the page."
-  },
-  {
-   "at": "added",
-   "text": "This delegation log, I wrote it myself, since the page doesn't give a working one."
-  },
-  {
-   "at": "added#2",
-   "text": "And the model setting here, uh, the page never says what it is."
-  },
-  {
-   "at": "demo",
-   "text": "Let's kick it off."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a short blog post, researched, drafted and critiqued."
-  },
-  {
-   "at": "sent",
-   "text": "This one takes a while."
-  },
-  {
-   "at": "result",
-   "text": "The sub-agents do show up, but only in the log I wrote, the page's Angular code can't give you that."
-  },
-  {
-   "at": "notepad",
-   "text": "So the agent side is fine, but the Angular delegation log has to be built from scratch."
+   "text": "And the full source it points to in the Code tab is React and Next.js, not Angular."
   },
   {
    "at": "+",
-   "text": "That's what I found, could you take a look?"
+   "text": "So there's no Angular delegation log you can build from this page."
+  },
+  {
+   "at": "notepad",
+   "text": "The agent's fine, it's the Angular log that's missing."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, please check it."
   }
  ],
  "page": "multi-agent-subagents"

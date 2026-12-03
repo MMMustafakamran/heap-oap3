@@ -21,7 +21,7 @@ const COMMON = { filePath: 'backend/_common.py', startLine: 1, endLine: 70 };
 
 export const PAGES = definePages([
   {
-    id: 'quickstart',
+    id: 'quickstart', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Quickstart (Angular)',
     videoName: 'Quickstart',
     docPath: '',
@@ -216,7 +216,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps',
+    id: 'mcp-apps', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -281,7 +281,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt',
+    id: 'use-interrupt', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     docPath: 'human-in-the-loop/useInterrupt',
@@ -293,7 +293,7 @@ export const PAGES = definePages([
     prompt: 'Please ship the v2 release.',
   },
   {
-    id: 'headless-interrupts',
+    id: 'headless-interrupts', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     docPath: 'human-in-the-loop/headless',
@@ -318,7 +318,7 @@ export const PAGES = definePages([
     prompt: 'Search my orders that have shipped.',
   },
   {
-    id: 'multi-agent-subagents',
+    id: 'multi-agent-subagents', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Sub-Agents',
     videoName: 'SubAgents',
     docPath: 'multi-agent/subagents',

@@ -3,67 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the Angular quickstart for OpenAI Agents, and umm, it's got a problem I want to show."
+   "text": "Ok, this is the Angular quickstart for OpenAI Agents, and umm, there's a problem with it."
   },
   {
    "at": "evidence",
-   "text": "The agent server loops over agents and uses a lifespan, and neither of those is ever defined."
+   "text": "The agent server loops over AGENTS and uses a lifespan, and neither of those is defined anywhere, there's no agent at all."
   },
   {
    "at": "evidence#2",
-   "text": "And the runtime step is just this callout, the guide it links is for Next.js."
-  },
-  {
-   "at": "ide",
-   "text": "So here's my project, with the code from the page."
-  },
-  {
-   "at": "added",
-   "text": "The imports and helpers in this common file weren't given, so I added them."
-  },
-  {
-   "at": "added#2",
-   "text": "Same in the agent server, no imports on the page."
-  },
-  {
-   "at": "added#3",
-   "text": "This lifespan, uh, it's used but never written, so I wrote it."
-  },
-  {
-   "at": "added#4",
-   "text": "The agent itself and the registry, also mine."
-  },
-  {
-   "at": "added#5",
-   "text": "The page never says how to start the server, so this bit's added."
-  },
-  {
-   "at": "added#6",
-   "text": "And this whole runtime server for Angular, I had to build it myself."
-  },
-  {
-   "at": "demo",
-   "text": "Alright, let's run it."
-  },
-  {
-   "at": "action",
-   "text": "Just checking it's connected."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, waiting on it."
-  },
-  {
-   "at": "result",
-   "text": "So it answers, but only on the setup I pieced together, the page alone doesn't give you anything that runs."
-  },
-  {
-   "at": "notepad",
-   "text": "Basically the backend is a fragment, no imports, no agent, and there's no Angular runtime server at all."
+   "text": "And the runtime step is just this callout, the guide it points to only has a Next.js route."
   },
   {
    "at": "+",
-   "text": "So, umm, please have someone look at this."
+   "text": "So there's no backend and no runtime you could actually start, following just this page."
+  },
+  {
+   "at": "notepad",
+   "text": "Short version, the backend's a fragment and Angular gets no runtime server."
+  },
+  {
+   "at": "+",
+   "text": "So, please have someone look at this."
   }
  ],
  "page": "quickstart"

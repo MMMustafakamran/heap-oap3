@@ -3,43 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Pausing the Agent for Input page, Angular, OpenAI Agents, and I've hit a problem."
+   "text": "Ok, this one's Pausing the Agent for Input, OpenAI Agents on Angular."
   },
   {
    "at": "evidence",
-   "text": "It talks about the backend agent pausing, umm, but no backend that pauses is ever shown."
+   "text": "It says when the backend agent pauses, but the page never shows a backend that pauses."
   },
   {
    "at": "evidence#2",
-   "text": "And this watches the default agent, which never pauses."
-  },
-  {
-   "at": "ide",
-   "text": "Here's my app with the page's interrupt code."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's see what happens."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking it to ship the release."
-  },
-  {
-   "at": "sent",
-   "text": "Waiting to see if it stops for me."
-  },
-  {
-   "at": "result",
-   "text": "No review panel, uh, the agent just answers and carries on."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page needs an agent that interrupts and never gives one, or the shape of what it sends."
+   "text": "And this watches the default agent, which is the quickstart one, and it never interrupts. The payload shape isn't given either."
   },
   {
    "at": "+",
-   "text": "That's all for this one, please look into it."
+   "text": "So you'd have to write the whole interrupting agent yourself before this does anything."
+  },
+  {
+   "at": "notepad",
+   "text": "Basically the frontend is here, but the backend it depends on isn't."
+  },
+  {
+   "at": "+",
+   "text": "Please take a look when you can."
   }
  ],
  "page": "use-interrupt"

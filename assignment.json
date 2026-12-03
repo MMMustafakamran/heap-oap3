@@ -129,10 +129,11 @@
      }
     ],
     "note": [
-     "page says connect the openai agents backend then run backend runtime and angular app and chat works",
-     "following just the page theres nothing to run, chat only answers on a backend and runtime i put together myself",
-     "_common.py has no imports,SLUG and get_forwarded_headers undefined, agent_server.py loops over AGENTS and uses lifespan which are never defined",
-     "no Agent is ever shown,and the linked runtime page only has a next.js route so no server for angular"
+     "page says connect the openai agents backend,run backend runtime and angular app and chat works",
+     "_common.py has no imports,SLUG and get_forwarded_headers undefined",
+     "agent_server.py loops over AGENTS and uses lifespan,neither is defined and no Agent is ever shown",
+     "runtime step is just a callout,linked guide only has a next.js route so no server for angular",
+     "nothing on the page u can actually start"
     ]
    }
   },
@@ -586,10 +587,10 @@
      }
     ],
     "note": [
-     "page says add provideMCPApps and the chat renders the app resources an mcp server returns",
-     "added it exactly,asked for an app and the agent just says no mcp app tool is available",
-     "page never says which mcp server to use or where to connect it,runtime config isnt shown either",
-     "only the browser provider is on the page so nothing can ever return an app"
+     "page says add provideMCPApps and the chat renders app resources an mcp server returns",
+     "only provideMCPApps is shown",
+     "no mcp server,no runtime mcpApps config,no agent change anywhere on the page",
+     "so nothing can ever return an app"
     ]
    }
   },
@@ -788,9 +789,9 @@
     ],
     "note": [
      "page says when the backend agent pauses injectInterrupt gives u the pending decision",
-     "asked to ship the release,the agent just answers,no review panel ever shows",
-     "injectInterrupt default watches the quickstart agent which never pauses",
-     "page never shows an openai agents backend that interrupts or what payload gives title and choices"
+     "no openai agents backend that pauses is shown anywhere",
+     "injectInterrupt default watches the quickstart agent which never interrupts",
+     "payload shape with title and choices is never given either"
     ]
    }
   },
@@ -838,9 +839,10 @@
      }
     ],
     "note": [
-     "page says store interruptController holds the pending decision when the backend interrupts",
-     "asked to ship the ticket,the agent just replies,no approval ever shows",
-     "injectAgentStore ticketing but no ticketing agent exists anywhere and no backend that interrupts"
+     "page says the store interruptController holds the pending decision when the backend interrupts",
+     "no backend that emits an interrupt is shown",
+     "injectAgentStore ticketing but no ticketing agent exists anywhere on the page",
+     "so theres no agent behind the store"
     ]
    }
   },
@@ -917,9 +919,9 @@
     ],
     "note": [
      "page says the ui renders a live delegation log while the supervisor delegates",
-     "the agent code is there but the angular part is a fragment,readDelegations subAgentRendererConfig SubAgentName never defined",
+     "angular snippet is a class fragment,readDelegations subAgentRendererConfig SubAgentName never defined",
      "code tab only has react next.js files,no angular log",
-     "had to write the delegation log myself and add demo_agents _common,then the sub agents show up"
+     "agent also needs demo_agents _common which is never shown"
     ]
    }
   },

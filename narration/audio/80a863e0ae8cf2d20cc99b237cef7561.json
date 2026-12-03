@@ -1,0 +1,9 @@
+{
+ "text": "It says when the backend agent pauses, but the page never shows a backend that pauses.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.805,
+ "file": "80a863e0ae8cf2d20cc99b237cef7561.mp3",
+ "clip": "OAP-angular-19-UseInterrupt",
+ "at": "evidence"
+}

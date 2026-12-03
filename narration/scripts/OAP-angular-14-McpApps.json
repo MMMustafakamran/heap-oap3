@@ -3,39 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is MCP Apps for OpenAI Agents with Angular, and there's a problem with it."
+   "text": "So this is the MCP Apps page for OpenAI Agents in Angular, and something's missing."
   },
   {
    "at": "evidence",
-   "text": "All the page shows is the browser provider, umm, there's no MCP server anywhere."
-  },
-  {
-   "at": "ide",
-   "text": "This is my app, I added the provider just like the page says."
-  },
-  {
-   "at": "demo",
-   "text": "Let's run it."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking it to open an app from its MCP server."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's see what it does."
-  },
-  {
-   "at": "result",
-   "text": "And the agent just says it has no app it can open, nothing shows up in the chat."
-  },
-  {
-   "at": "notepad",
-   "text": "The page never says which MCP server to use or how the runtime connects to it."
+   "text": "All it gives you is provideMCPApps, and this line says requests go through the agent, but there's no MCP server and no runtime config shown."
   },
   {
    "at": "+",
-   "text": "So that's the issue here, kindly check it out."
+   "text": "Without a server there's nothing that could ever return an app, so the page can't work as written."
+  },
+  {
+   "at": "notepad",
+   "text": "So only the browser half is here, the whole server side is missing."
+  },
+  {
+   "at": "+",
+   "text": "That's it from me on this one."
   }
  ],
  "page": "mcp-apps"

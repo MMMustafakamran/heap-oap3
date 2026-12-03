@@ -1,0 +1,9 @@
+{
+ "text": "The agent's fine, it's the Angular log that's missing.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.715,
+ "file": "098367eb2e54f78ca176a2a4167d1e9a.mp3",
+ "clip": "OAP-angular-22-SubAgents",
+ "at": "notepad"
+}
