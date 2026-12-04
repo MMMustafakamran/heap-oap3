@@ -14,6 +14,22 @@
    "text": "This is my project, the Angular side is copied from the page."
   },
   {
+   "at": "added",
+   "text": "The agent server's mostly mine, uh, these imports weren't on any page."
+  },
+  {
+   "at": "added#2",
+   "text": "This lifespan's used but never written, so I added it."
+  },
+  {
+   "at": "added#3",
+   "text": "The agent itself, I had to write that too."
+  },
+  {
+   "at": "added#4",
+   "text": "And how to start it, that's added as well."
+  },
+  {
    "at": "demo",
    "text": "Let's run it."
   },
