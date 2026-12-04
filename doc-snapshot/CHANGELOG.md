@@ -3,6 +3,10 @@
 What the CopilotKit Angular + AG2 docs changed under this repo.
 Only pages that actually moved are recorded — a sync that finds everything unchanged writes nothing here at all.
 
+## 2026-12-04 (generative-ui/a2ui)
+
+- generative-ui/a2ui: LOW prose (+1 / -1)
+
 ## 2026-11-20
 
 - prebuilt-components: NEW new (+106 / -0)
